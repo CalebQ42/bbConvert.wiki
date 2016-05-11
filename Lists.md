@@ -25,6 +25,7 @@ The [ul] and [bullet] tags creates an unordered (bulleted) list:
     *Item 2
     [/bullet]
 
+###Tips
 If you put a list inside of another list then you get multiple levels:
 
     [ul]
