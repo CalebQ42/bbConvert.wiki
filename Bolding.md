@@ -1,2 +1,7 @@
 # [b] and [bold]
-These tags simply bold anything that happens to be between the initial [b] / [bold] tag and the final [/b] / [/bold] tag.
+These are used to bold text.
+## Usage
+You simply put the text you want to bold in between the tags:
+
+    [b]Some Text[/b]
+    [bold]Some Text[/b]
