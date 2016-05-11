@@ -1,4 +1,4 @@
-[Home](Home)
-[Tags](General)
-*[Bold](Bold)
-*[Italics](Italicals)
+[Home](Home)  
+[Tags](General)  
+*    [Bold](Bolding)  
+*    [Italics](Italicals)
