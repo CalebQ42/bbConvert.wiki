@@ -1,2 +1,7 @@
 # [i] and [italics]
-These tags simply italicize the text that happens to be between the initial [i] / [/italics] and the final [/i] / [/italics]
+These tags are used to italicize some text
+## Usage
+You simply put the text you want to italicize in between the tags:
+
+    [i]Some Text[/i]
+    [italics]Some Text[/italics]
