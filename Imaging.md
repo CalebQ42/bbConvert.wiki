@@ -13,8 +13,8 @@ You can adjust the actual size of the image with a starting parameter in the for
 
 Or by the width= and height= parameters (starting parameter takes precedence):
 
-   [img width=500 height=20%]Image URL[/img]
-   [image width=500 height=20%]Image URL[/image]
+    [img width=500 height=20%]Image URL[/img]
+    [image width=500 height=20%]Image URL[/image]
 
 You can set the alternate text (text that shows up when the picture is unavailable and what's said if someone is using a screen reader) with the alt= parameter. Quotes are necessary:
 
@@ -34,6 +34,6 @@ You can set whether the image is on the left of right side of the page by simply
     [image left]Image URL[/image]
 
 #### Tip
-You can make an image a clickable link by putting it inside a [url] or [link] with a starting parameter.
+You can make an image a clickable link by putting it inside a [url] or [link] with a starting parameter:
 
     [url=http://google.com][img]Image URL[/img][/url]
