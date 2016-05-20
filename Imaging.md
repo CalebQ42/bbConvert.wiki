@@ -33,7 +33,12 @@ You can set whether the image is on the left of right side of the page by simply
     [img left]Image URL[/img]
     [image left]Image URL[/image]
 
-#### Tip
+#### Tips
 You can make an image a clickable link by putting it inside a [url] or [link] with a starting parameter:
 
     [url=http://google.com][img]Image URL[/img][/url]
+    [link=http://google.com][img]Image URL[/img][/link]
+    [url=http://google.com][image]Image URL[/image][/url]
+    [link=http://google.com][image]Image URL[/image][/link]
+
+It is recommended that you include either left or right, if you don't then any following text will start at the bottom right of the image. If you include either left or right then text with wrap around the image.
