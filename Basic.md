@@ -14,3 +14,6 @@ Some tags take in values in the tags that allows you to do fancy stuff with with
 An additional parameter(s) takes the form of `info=value` and must always have a space in front of it. (Ex: `[font variant=upper]hello[/font]` will produce HELLO). What parameters are available is said in the tag's page.
 
 Some tags can take in multiple values with multiple parameters. Probably the tag with the most available parameters is the [img] tag. You can do something complex like `[img=500x20 alt="Hello" title="A Picture"]An image URL[/img]`.
+
+### Tag support
+BBConvert has support for all of the following tags and parameters
