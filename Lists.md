@@ -32,7 +32,3 @@ If you put a list inside of another list then you get multiple levels:
     *This is a test
     [ol]*Item 1 *Item 2[/ol]
     [/ul]
-
-## Bugs
-At the moment if there is an empty tag `[]` inside the list the the entire list won't display.  
-If there is a lone list tag `[ul], [ol], [bullet], or [number]` inside the list then it won't be properly processed so the unprocessed text will be outputed.
